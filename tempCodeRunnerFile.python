@@ -1,0 +1,7 @@
+def add(a,b):
+    print("wel come")
+    print("addition is:",a+b)
+for i in range(100):
+    a=int(input("enter a number:"))
+    b=int(input("enter a number"))
+    add(a,b) 
